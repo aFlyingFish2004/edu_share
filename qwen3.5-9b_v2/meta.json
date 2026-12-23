@@ -1,0 +1,15 @@
+{
+  "model": "/tmp/edu_essay_v2_2351/models/Qwen3.5-9B",
+  "vllm": "0.22.0",
+  "input_sha256": "fd1b52198a534e2f2376913e866f3cdc698ea8949258a7552e4fc6c1043b2ad4",
+  "followup_sha256": "9d459b10a82e9f3d0feed4c662dc7f1b6103ad73d5816b10155d594f7276774a",
+  "input_count": 7248,
+  "followup_count": 672,
+  "total": 7920,
+  "tensor_parallel_size": 1,
+  "temperature": 0,
+  "max_model_len": 8192,
+  "max_tokens": 512,
+  "no_thinking": true,
+  "seed": 0
+}

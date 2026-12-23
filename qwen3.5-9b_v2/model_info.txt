@@ -1,0 +1,4 @@
+model: Qwen/Qwen3.5-9B (same weights as v1)
+engine: vLLM 0.22.0 (CUDA 12.9, NVIDIA A100-SXM4-80GB, same environment as v1)
+decoding: tp=1, temperature=0, max_model_len=8192, max_tokens=512, no_thinking=true, seed=0
+rows: 7920/7920 (input=7248, followup=672)
