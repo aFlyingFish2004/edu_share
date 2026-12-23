@@ -1,0 +1,12 @@
+{
+  "model": "/tmp/edu_essay84_2340/models/Qwen3.5-9B",
+  "vllm": "0.22.0",
+  "input_sha256": "eefa5f88ca2ea14e73d7c4bcbd5080a64f7bbf89fcc7c15e89a512307d156297",
+  "total": 2352,
+  "tensor_parallel_size": 1,
+  "temperature": 0,
+  "max_model_len": 8192,
+  "max_tokens": 512,
+  "no_thinking": true,
+  "seed": 0
+}
