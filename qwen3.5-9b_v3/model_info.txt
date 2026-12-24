@@ -1,0 +1,4 @@
+model: Qwen/Qwen3.5-9B (same weights as v1 and v2)
+engine: vLLM 0.22.0 (CUDA 12.9, NVIDIA A100-SXM4-80GB, same environment as v1 and v2)
+decoding: tp=1, context=12288, batch=48, temperature=0, max_tokens=1, thinking=false, logprobs_mode=processed_logprobs, seed=0
+rows: 96848/96848 (all 5 stages complete)

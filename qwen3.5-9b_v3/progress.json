@@ -1,0 +1,18 @@
+{
+  "saved": 96848,
+  "total": 96848,
+  "complete": true,
+  "completed_stages": [
+    "01_real.jsonl",
+    "02_control.jsonl",
+    "03_rollback.jsonl",
+    "04_robust.jsonl",
+    "05_extra.jsonl"
+  ],
+  "choice_counts": {
+    "B": 35323,
+    "C": 29603,
+    "A": 31922
+  },
+  "responses_sha256": "6921bc2c4441069917f57b80b8304f60bc39c43fc7dfff178af53f44f1b37020"
+}
