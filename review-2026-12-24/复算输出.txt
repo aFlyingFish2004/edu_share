@@ -1,0 +1,59 @@
+R2 full-population worst-case bounds (not CI) -0.30505952380952384 0.49255952380952384
+field order source Counter({'1': 151, '0': 17})
+R2 by first field source: n=151, authors=82, 0.09934 [0.06250, 0.14000]
+field order example Counter({'0': 95, '1': 73})
+R2 by first field example: n=73, authors=48, -0.01370 [-0.04605, 0.02083]
+R2 complete: n=224, authors=83, 0.07480 [0.03514, 0.12299]
+R3 same subset: n=224, authors=83, -0.00201 [-0.03514, 0.03163]
+R3 minus R2 complete: n=224, authors=83, -0.07681 [-0.12249, -0.03363]
+R3 net signs Counter({0: 288, 1: 25, -1: 23})
+base (none,matched,other) Counter({(1, 1, 1): 24, (0, 0, 0): 8, (0, 1, 0): 2, (1, 1, 0): 2, (0, 1, 1): 1, (1, 0, 0): 1}) discordant [(('59', '12', '0'), (0, 1, 0)), (('65', '12', '1'), (0, 1, 0)), (('17', '23', '0'), (1, 1, 0)), (('17', '23', '1'), (1, 1, 0))]
+base 1-2: n=38, authors=19, 0.10526 [0.00000, 0.23684]
+base 2-0: n=38, authors=19, -0.05263 [-0.18421, 0.05263]
+base 1-0: n=38, authors=19, 0.05263 [-0.05263, 0.15789]
+flip1 (none,matched,other) Counter({(1, 1, 1): 26, (0, 0, 0): 9, (0, 1, 0): 1, (1, 0, 0): 1, (1, 1, 0): 1}) discordant [(('75', '12', '1'), (0, 1, 0)), (('21', '23', '1'), (1, 1, 0))]
+flip1 1-2: n=38, authors=19, 0.05263 [0.00000, 0.13158]
+flip1 2-0: n=38, authors=19, -0.05263 [-0.13158, 0.00000]
+flip1 1-0: n=38, authors=19, 0.00000 [-0.07895, 0.07895]
+flip2 (none,matched,other) Counter({(1, 1, 1): 26, (0, 0, 0): 7, (0, 1, 0): 2, (0, 1, 1): 1, (0, 0, 1): 1, (1, 0, 0): 1}) discordant [(('65', '12', '0'), (0, 1, 0)), (('65', '12', '1'), (0, 1, 0)), (('74', '23', '1'), (0, 0, 1))]
+flip2 1-2: n=38, authors=19, 0.02632 [-0.07895, 0.15789]
+flip2 2-0: n=38, authors=19, 0.02632 [-0.05263, 0.10526]
+flip2 1-0: n=38, authors=19, 0.05263 [-0.05263, 0.18421]
+majority (none,matched,other) Counter({(1, 1, 1): 26, (0, 0, 0): 8, (0, 1, 0): 2, (0, 1, 1): 1, (1, 0, 0): 1}) discordant [(('65', '12', '0'), (0, 1, 0)), (('65', '12', '1'), (0, 1, 0))]
+majority 1-2: n=38, authors=19, 0.05263 [0.00000, 0.15789]
+majority 2-0: n=38, authors=19, 0.00000 [-0.07895, 0.07895]
+majority 1-0: n=38, authors=19, 0.05263 [-0.05263, 0.18421]
+count >1e-6 60
+0 R2_both_right: n=60, authors=30, 1.00000 [1.00000, 1.00000]
+count >1e-6 4
+0 R3_both_right: n=60, authors=30, 0.06667 [0.01667, 0.13333]
+count >1e-6 56
+0 score_drop: n=60, authors=30, 2.29583 [1.91875, 2.69583]
+count >1e-6 55
+0 score_control: n=60, authors=30, 1.86042 [1.55208, 2.21458]
+R3 paired answers Counter({('yes', 'yes'): 56, ('yes', 'no'): 4})
+both yes with score drop 52
+controlled contrast by target Counter({('p', True): 29, ('r', True): 26, ('r', False): 4, ('p', False): 1})
+0 score drop positive: n=60, authors=30, 0.93333 [0.86667, 0.98333]
+count >1e-6 44
+1 R2_both_right: n=60, authors=30, 0.73333 [0.60000, 0.85000]
+count >1e-6 7
+1 R3_both_right: n=60, authors=30, 0.11667 [0.05000, 0.20000]
+count >1e-6 43
+1 score_drop: n=60, authors=30, 0.53125 [0.18125, 0.88750]
+count >1e-6 33
+1 score_control: n=60, authors=30, 0.17083 [-0.18750, 0.50417]
+R3 paired answers Counter({('yes', 'yes'): 44, ('yes', 'no'): 7, ('no', 'no'): 5, ('no', 'yes'): 4})
+both yes with score drop 34
+controlled contrast by target Counter({('p', True): 21, ('r', False): 18, ('r', True): 12, ('p', False): 9})
+1 score drop positive: n=60, authors=30, 0.71667 [0.60000, 0.81667]
+flip diff-base: n=168, authors=84, -0.19643 [-0.27381, -0.11905]
+ok diff-base: n=168, authors=84, 0.00893 [-0.03571, 0.05357]
+gold 1 denominator 140 matches 104 116
+class conditional match diff-base: n=70, authors=54, 0.08571 [0.02941, 0.14286]
+gold 0 denominator 196 matches 108 99
+class conditional match diff-base: n=98, authors=68, -0.04592 [-0.10550, 0.01075]
+base tokens 517648 miss, flip Counter({(0, 0): 80, (1, 0): 36, (0, 1): 29, (1, 1): 23}) risk at 19,52 [0.3288590604026846, 0.3275862068965517]
+diff tokens 847768 miss, flip Counter({(0, 0): 98, (1, 0): 51, (0, 1): 11, (1, 1): 8}) risk at 19,52 [0.33557046979865773, 0.28448275862068967]
+bootstrap mean and CI of risk diff-base @19: 0.00783 [-0.03356, 0.05369]
+bootstrap mean and CI of risk diff-base @52: -0.02203 [-0.07759, 0.03448]
