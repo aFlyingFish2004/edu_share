@@ -1,0 +1,19 @@
+{
+  "model": "Qwen3-32B",
+  "vllm": "0.22.0",
+  "config_sha256": "97e295b63283935788fac5e4f8860862a56d4089538cafc93f0431f2ebe483bb",
+  "input_sha256": "dcb5a84e7c41a86086cb02d6d694f469f1165372e2033d60450f214d29c0af08",
+  "total": 672,
+  "seed": 0,
+  "tp": 2,
+  "context": 12288,
+  "temperature": 0,
+  "max_tokens": 1,
+  "thinking": false,
+  "logprobs_mode": "processed_logprobs",
+  "token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34
+  }
+}

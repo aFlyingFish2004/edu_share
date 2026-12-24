@@ -1,0 +1,14 @@
+{
+  "saved": 672,
+  "total": 672,
+  "complete": true,
+  "completed_stages": [
+    "items.jsonl"
+  ],
+  "choice_counts": {
+    "B": 213,
+    "A": 266,
+    "C": 193
+  },
+  "responses_sha256": "91e691c584191352fe647bdeb531cbe5d1dbb2950008be2ff3c5be3246049d27"
+}

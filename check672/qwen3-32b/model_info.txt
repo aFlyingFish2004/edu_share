@@ -1,0 +1,6 @@
+model: Qwen/Qwen3-32B
+quantization: none (BF16)
+gpu: 2x NVIDIA A100-SXM4-80GB
+engine: vLLM 0.22.0 (CUDA 12.9)
+decoding: tp=2, context=12288, batch=16, temperature=0, max_tokens=1, thinking=false, logprobs_mode=processed_logprobs, seed=0
+rows: 672/672
