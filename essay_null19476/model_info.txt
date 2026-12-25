@@ -1,0 +1,5 @@
+models: Qwen/Qwen3-32B (TP=2, batch=16, 9738 rows), NousResearch/Meta-Llama-3.1-8B-Instruct (TP=1, batch=16, 9738 rows)
+quantization: none (BF16, same weights as previous runs)
+gpu: 2x NVIDIA A100-SXM4-80GB
+engine: vLLM 0.22.0 (CUDA 12.9)
+rows: 19476/19476
