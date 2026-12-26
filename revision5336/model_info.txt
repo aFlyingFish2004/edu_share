@@ -1,0 +1,6 @@
+models:
+  - Qwen/Qwen3.5-9B (BF16, TP=1, full: 74704 decisions)
+  - Qwen/Qwen3-32B (BF16, TP=2, core: 32016 decisions)
+  - intfloat/multilingual-e5-large (FP32, 5336 x 1024 embeddings)
+gpu: 2x NVIDIA A100-SXM4-80GB
+engine: vLLM 0.22.0 (CUDA 12.9)
