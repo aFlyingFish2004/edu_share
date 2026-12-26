@@ -1,0 +1,5 @@
+models:
+  - Qwen/Qwen3.5-9B (BF16, TP=1, 1x NVIDIA A100-SXM4-80GB, full: 359376 requests)
+  - Qwen/Qwen3-32B (BF16, TP=2, 2x NVIDIA A800-SXM4-80GB, full: 395920 requests)
+engine: vLLM 0.22.0 (CUDA 12.9)
+note: full archives include pilot, main, core, and audit stages (755296 requests total).
